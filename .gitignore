@@ -1,0 +1,5 @@
+venv/
+models/
+__pycache__/
+temp_5s_clip.wav
+noise_logs.csv  
