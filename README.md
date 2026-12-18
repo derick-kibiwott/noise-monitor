@@ -178,5 +178,3 @@ Contributions are welcome!
 ## 📄 License
 
 Distributed under the MIT License. Add a `LICENSE` file to make it official.
-
----
